@@ -109,6 +109,12 @@
             "fixed-in": "5.4.31-p1",
             "id": "SS-2026-009",
             "note": "Critical; upstream fixed it on the 5.4 line in 5.4.31, which 5.4.31-p1 merges."
+        },
+        "PKSA-k7jf-2b69-29bk": {
+            "package": "silverstripe/assets",
+            "fixed-in": "2.4.6-p1",
+            "id": "CVE-2026-91111",
+            "note": "Same vulnerability as PKSA-vyds-y4jb-5ff4 (userforms); Packagist added this assets advisory on 2026-12-03. Upstream fix 88750f95e8 is in the assets fork since 2.4.6-p1."
         }
     }
 }
